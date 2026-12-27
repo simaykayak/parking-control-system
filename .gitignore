@@ -1,0 +1,13 @@
+# Executable files
+/parking
+/ParkingControlSystem
+
+# Build files
+/build/
+*.o
+
+# macOS files
+.DS_Store
+
+# VS Code settings
+.vscode/
